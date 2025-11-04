@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server that provides Claude with access to your Bear App notes. Search, retrieve, and analyze your Bear notes directly from Claude Desktop or any MCP-compatible client.
 
+<a href="https://glama.ai/mcp/servers/@netologist/mcp-bear-notes">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@netologist/mcp-bear-notes/badge" alt="Bear Notes Server MCP server" />
+</a>
+
 ## Features
 
 ### 🔍 Search & Discovery
